@@ -1,0 +1,8 @@
+{
+  "name": "mern-task-manager",
+  "private": true,
+  "scripts": {
+    "postinstall": "npm install --prefix backend && npm install --prefix frontend",
+    "start": "node scripts/start.js"
+  }
+}
